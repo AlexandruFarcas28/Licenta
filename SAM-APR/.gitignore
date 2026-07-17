@@ -1,0 +1,9 @@
+﻿node_modules/
+.expo/
+dist/
+build/
+.env
+android/.gradle/
+android/app/build/
+android/local.properties
+*.db

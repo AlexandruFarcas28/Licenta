@@ -1,0 +1,62 @@
+{
+  "expo": {
+    "name": "SAM-APR",
+    "slug": "sam-apr",
+    "scheme": "sam-apr",
+    "newArchEnabled": false,
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#101827"
+    },
+
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.yourname.samapr"
+    },
+
+    "android": {
+      "package": "com.yourname.samapr",
+
+      "adaptiveIcon": {
+        "backgroundColor": "#101827"
+      },
+
+      "permissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.USE_EXACT_ALARM",
+        "android.permission.VIBRATE",
+        "android.permission.WAKE_LOCK",
+        "android.permission.RECEIVE_BOOT_COMPLETED"
+      ]
+    },
+
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/icon.png",
+          "color": "#2476ff",
+          "androidMode": "default",
+          "androidCollapsedTitle": "Memento SAM"
+        }
+      ]
+    ],
+
+    "extra": {
+      "eas": {
+        "projectId": "5f8de0c3-7349-45e1-a9c7-788617ef8900"
+      }
+    }
+  }
+}
